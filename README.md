@@ -1,15 +1,24 @@
 # EPA CompTox MCP Server [![CI](https://github.com/ToxMCP/comptox-mcp/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ToxMCP/comptox-mcp/actions/workflows/ci.yml) [![DOI](https://img.shields.io/badge/DOI-10.64898%2F2026.02.06.703989-blue)](https://doi.org/10.64898/2026.02.06.703989) [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](./LICENSE) [![Release](https://img.shields.io/github/v/release/ToxMCP/comptox-mcp?sort=semver)](https://github.com/ToxMCP/comptox-mcp/releases) [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 
-> Part of **ToxMCP** Suite -> https://github.com/ToxMCP/toxmcp
->
-> **Public MCP endpoint for EPA Computational Toxicology (CompTox) evidence federation.** Expose chemical identity, hazard, exposure, bioactivity, metadata, screening-prioritization summaries, contract-manifest discovery, and cross-suite handoff builders to any MCP-aware agent (Codex CLI, Gemini CLI, Claude Code, etc.).
->
-> **Maintainer:** [Ivo Djidrovski (`@senseibelbi`)](https://github.com/senseibelbi)
->
-> **Contact:** Use [GitHub Issues](https://github.com/ToxMCP/comptox-mcp/issues) for bugs, usage questions, and feature requests; use the [in4r.ai contact form](https://www.in4r.ai/#contact) for private general inquiries; and report vulnerabilities through [GitHub's private security advisory channel](https://github.com/ToxMCP/comptox-mcp/security/advisories/new).
+**CompTox MCP helps AI assistants trace chemical safety evidence back to US EPA records.** Confirm a substance’s identity, compare hazard and exposure data, and explore ToxCast and Tox21 assay results alongside the biological pathways they may affect.
+
+[Quick start](#quick-start) · [Tool catalog](#tool-catalog) · [ToxMCP suite](https://github.com/ToxMCP/toxmcp) · [Support](./SUPPORT.md)
 
 > [!IMPORTANT]
 > **An EPA CompTox API key is required for live chemical data.** [Request a key using EPA's official instructions](https://www.epa.gov/comptox-tools/computational-toxicology-and-exposure-apis-about), or email [ccte_api@epa.gov](mailto:ccte_api@epa.gov) for API-key help. After cloning the repository, put the key in `.env` as `CTX_API_KEY`; never commit or share it.
+
+<details>
+<summary>Illustrative example · Does an inactive assay rule out the signal we saw?</summary>
+
+An assessor reviewing bisphenol A finds an active result for oestrogen receptor alpha and an inactive result for androgen receptor antagonism. Can both be right?
+
+Yes. The first assay measures activation of one receptor. The second asks whether the substance blocks a different receptor. Ask the assistant to put the assay names, concentrations, units and responses side by side. A reviewer can then see which result bears on each question and where a follow-up test would help.
+
+</details>
+
+[Ivo Djidrovski, PhD](https://www.in4r.ai/founder) maintains this independent connector. At [in4R](https://www.in4r.ai/services/toxicology-ai-agents), he helps teams build AI assistants that link each finding to the underlying data.
+
+Maintainer [@senseibelbi](https://github.com/senseibelbi) · [GitHub Issues](https://github.com/ToxMCP/comptox-mcp/issues) · [Private enquiries](https://www.in4r.ai/#contact) · [Report a vulnerability privately](https://github.com/ToxMCP/comptox-mcp/security/advisories/new)
 
 ## Architecture
 
