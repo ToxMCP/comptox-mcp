@@ -2,7 +2,21 @@
 
 ## [Unreleased]
 
-## [0.3.0] - Unreleased migration candidate
+## [0.3.1] - 2026-12-24
+
+### Security
+
+- Require opentelemetry-api 1.45.2 or newer in the package metadata, not only in the lock, so wheel installs exclude the versions affected by CVE-2026-114603 and CVE-2026-126360.
+- Refresh certifi, opentelemetry-api and Black in the committed locks.
+
+### Changed
+
+- Pin CI actions to verified upstream releases.
+- Introduce the README with a two-assay evidence example.
+
+No tool, schema, resource or scientific contract changes.
+
+## [0.3.0] - 2026-10-02
 
 - Add the stable MCP 2.2.0 protocol adapter, per-request modern HTTP discovery and a dual-generation stdio entry point.
 - Preserve the released legacy HTTP/WebSocket handlers and all 85 tools, ten resources and scientific contracts.

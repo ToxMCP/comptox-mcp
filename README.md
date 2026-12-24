@@ -91,9 +91,11 @@ The current implementation follows a layered model:
 - `Contract layers` are split intentionally: `docs/contracts/schemas/` for MCP response wrappers, `schemas/` for cross-suite portable evidence objects.
 - `Regression gates` keep README, live discovery, published schemas, and AOP/PBPK handoff fixtures aligned before release.
 
-## What's New In v0.3.0
+## What's New In v0.3.1
 
-This is an **unreleased SDK2 migration candidate**. The published `v0.2.7` deployment continues to serve existing clients until a separately reviewed rollout.
+`v0.3.1` is a dependency security patch. The package now requires a patched `opentelemetry-api`; tools, schemas and scientific contracts are unchanged. See the [`v0.3.1` release cleanup](docs/releases/v0.3.1_release_description.md).
+
+It builds on the SDK2 migration released in `v0.3.0`:
 
 - Stable MCP Python SDK 2.2.0 serves protocol `2026-07-28` on the existing `/mcp` endpoint and adds `comptox-mcp-stdio`.
 - Existing HTTP initialization, method aliases, WebSocket sessions, tool names, schemas, provenance and evidence-federation behavior remain available. Python 3.10 remains supported.
@@ -462,6 +464,7 @@ Tool annotations identify these public retrieval tools as read-only and idempote
 
 ## Roadmap
 
+- Prepared: [`v0.3.1` release cleanup](docs/releases/v0.3.1_release_description.md) — patched OpenTelemetry minimum and refreshed locks.
 - Prepared: [`v0.2.7` release cleanup](docs/releases/v0.2.7_release_description.md) — maintained transport dependencies and scientific CI runtime.
 - Completed: [`v0.2.6` release cleanup](docs/releases/v0.2.6_release_description.md) — self-contained wheel contract schemas and standalone startup verification.
 - Completed: [`v0.2.5` release cleanup](docs/releases/v0.2.5_release_description.md) — schema-valid, readable chemical search and resolution responses.

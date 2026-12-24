@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "epacomp-tox-mcp"
-version = "0.3.0"
+version = "0.3.1"
 description = "Evidence federation MCP server for the EPA CompTox API"
 readme = "README.md"
 license = "Apache-2.0"
@@ -34,6 +34,7 @@ dependencies = [
     "pydantic>=2.7,<3.0",
     "pydantic-settings>=2.14.2,<3.0",
     "jsonschema>=4.21,<5.0",
+    "opentelemetry-api>=1.45.2,<2.0",
 ]
 
 [project.scripts]

@@ -1,6 +1,6 @@
 # Predictive Micro-Server Harness
 
-> The unreleased `v0.3.0` SDK2 candidate preserves the `v0.2.7` public evidence-federation boundary. See [the migration guide](mcp_sdk2.md).
+> `v0.3.1` preserves the `v0.2.7` public evidence-federation boundary. See [the migration guide](mcp_sdk2.md).
 
 
 > Experimental/internal guide. The predictive service harness described here is not part of the default public MCP tool catalog released in `v0.2.7`.

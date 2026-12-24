@@ -25,4 +25,4 @@ Keep this document updated as new endpoints are added or mirrors change. Consist
 
 ## SDK2 candidate transport
 
-The unreleased v0.3.0 candidate adds modern stateless JSON HTTP at `/mcp` and `comptox-mcp-stdio`. The existing legacy HTTP and `/mcp/ws` handlers remain. Configure `EPACOMP_MCP_ALLOWED_HOSTS` and `EPACOMP_MCP_ALLOWED_ORIGINS` for gateway authority; inbound authentication remains the existing gateway/WebSocket responsibility. Both HTTP protocol paths enforce `EPACOMP_MCP_MAX_REQUEST_BYTES` (4 MiB default). See [the migration guide](../mcp_sdk2.md).
+Version 0.3.0 added modern stateless JSON HTTP at `/mcp` and `comptox-mcp-stdio`. The existing legacy HTTP and `/mcp/ws` handlers remain. Configure `EPACOMP_MCP_ALLOWED_HOSTS` and `EPACOMP_MCP_ALLOWED_ORIGINS` for gateway authority; inbound authentication remains the existing gateway/WebSocket responsibility. Both HTTP protocol paths enforce `EPACOMP_MCP_MAX_REQUEST_BYTES` (4 MiB default). See [the migration guide](../mcp_sdk2.md).

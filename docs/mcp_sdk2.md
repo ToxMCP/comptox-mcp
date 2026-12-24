@@ -1,6 +1,6 @@
 # SDK2 compatibility and hosting
 
-This unreleased v0.3.0 candidate uses stable `mcp==2.2.0`. SDK2 modern clients use protocol `2026-07-28`; older clients keep the released initialization/HTTP alias path. The existing WebSocket interface remains implemented by its legacy handler, including authorization, sessions, streaming, cancellation and capability negotiation.
+Since v0.3.0, the server uses stable `mcp==2.2.0`. SDK2 modern clients use protocol `2026-07-28`; older clients keep the released initialization/HTTP alias path. The existing WebSocket interface remains implemented by its legacy handler, including authorization, sessions, streaming, cancellation and capability negotiation.
 
 ## Client setup
 

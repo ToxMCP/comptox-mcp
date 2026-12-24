@@ -1,6 +1,6 @@
 # Development Guide
 
-> The unreleased `v0.3.0` SDK2 candidate preserves the `v0.2.7` public evidence-federation boundary. See [the migration guide](mcp_sdk2.md).
+> `v0.3.1` preserves the `v0.2.7` public evidence-federation boundary. See [the migration guide](mcp_sdk2.md).
 
 
 This document provides guidance for developers who want to extend or modify the EPA CompTox MCP implementation.
